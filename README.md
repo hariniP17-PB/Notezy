@@ -1,0 +1,2 @@
+# Notezy
+Digital Notes Management
